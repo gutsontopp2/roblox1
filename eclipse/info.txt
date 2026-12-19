@@ -1,0 +1,4 @@
+# Facts about Eclipse that captions and on-screen text may use. Edit freely.
+name: Eclipse
+status: unknown   # change to "released" or "releasing soon"
+about:            # one line about the game, e.g. genre / what you do in it
